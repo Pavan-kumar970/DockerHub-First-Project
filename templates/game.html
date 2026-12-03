@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111827">
+    <title>Tic-Tac-Toe | Flask Game</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='game.js') }}" defer></script>
+  </head>
+  <body>
+    <main class="game-card">
+      <p class="eyebrow">A little friendly competition</p>
+      <h1>Tic-Tac-Toe</h1>
+      <p class="instructions">Take turns. Get three in a row to win.</p>
+
+      <p class="status" id="status" role="status" aria-live="polite">X's turn</p>
+
+      <div class="board" id="board" role="group" aria-label="Tic-Tac-Toe board">
+        <button class="square" type="button" data-index="0" aria-label="Row 1, column 1, empty"></button>
+        <button class="square" type="button" data-index="1" aria-label="Row 1, column 2, empty"></button>
+        <button class="square" type="button" data-index="2" aria-label="Row 1, column 3, empty"></button>
+        <button class="square" type="button" data-index="3" aria-label="Row 2, column 1, empty"></button>
+        <button class="square" type="button" data-index="4" aria-label="Row 2, column 2, empty"></button>
+        <button class="square" type="button" data-index="5" aria-label="Row 2, column 3, empty"></button>
+        <button class="square" type="button" data-index="6" aria-label="Row 3, column 1, empty"></button>
+        <button class="square" type="button" data-index="7" aria-label="Row 3, column 2, empty"></button>
+        <button class="square" type="button" data-index="8" aria-label="Row 3, column 3, empty"></button>
+      </div>
+
+      <button class="reset-button" id="reset" type="button">New game</button>
+    </main>
+  </body>
+</html>

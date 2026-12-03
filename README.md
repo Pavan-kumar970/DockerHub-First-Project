@@ -1,6 +1,6 @@
 # Flask Docker starter
 
-A minimal Flask app served by Gunicorn on port 5000.
+A Flask app served by Gunicorn on port 5000, with a two-player Tic-Tac-Toe game.
 
 ## Run locally with Docker
 
@@ -11,8 +11,9 @@ docker build -t flask-docker-app:latest .
 docker run --rm -p 5000:5000 flask-docker-app:latest
 ```
 
-Open <http://localhost:5000> to see `Hello from Flask`. Stop the container with
-Ctrl+C.
+Open <http://localhost:5000/game> to play. The root endpoint at
+<http://localhost:5000> still responds with `Hello from Flask`. Stop the
+container with Ctrl+C.
 
 ## Publish to Docker Hub
 
@@ -26,10 +27,12 @@ docker push <dockerhub-username>/flask-docker-app:latest
 
 ## Push to GitHub
 
-Create an empty repository on GitHub, then replace the URL below. The initial
-commit is already created.
+Create an empty repository on GitHub, then replace the URL below. Commit the
+project changes before pushing:
 
 ```powershell
+git add .
+git commit -m "Add Tic-Tac-Toe game"
 git remote add origin https://github.com/<github-username>/<repository>.git
 git branch -M main
 git push -u origin main
