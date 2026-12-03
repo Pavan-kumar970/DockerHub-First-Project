@@ -1,6 +1,8 @@
-# Flask Docker starter
+# Pavan's Game — Flask game
 
-A Flask app served by Gunicorn on port 5000, with a two-player Tic-Tac-Toe game.
+A Flask app served by Gunicorn on port 5000, featuring a redesigned Tic-Tac-Toe
+game. Play against the computer or challenge a friend, and keep score across
+rounds.
 
 ## Run locally with Docker
 
@@ -11,9 +13,8 @@ docker build -t flask-docker-app:latest .
 docker run --rm -p 5000:5000 flask-docker-app:latest
 ```
 
-Open <http://localhost:5000/game> to play. The root endpoint at
-<http://localhost:5000> still responds with `Hello from Flask`. Stop the
-container with Ctrl+C.
+Open <http://localhost:5000> to play (or use <http://localhost:5000/game>).
+Stop the container with Ctrl+C.
 
 ## Publish to Docker Hub
 
@@ -32,7 +33,7 @@ project changes before pushing:
 
 ```powershell
 git add .
-git commit -m "Add Tic-Tac-Toe game"
+git commit -m "Redesign Pavan's Game"
 git remote add origin https://github.com/<github-username>/<repository>.git
 git branch -M main
 git push -u origin main
